@@ -1,0 +1,9 @@
+{
+  "period": "FY2025",
+  "products": {
+    "Core":    {"budget_units": 10.0, "budget_price": 80.0, "actual_units": 10.6, "actual_price": 78.0, "budget_unit_cost": 46.0, "actual_unit_cost": 46.8},
+    "Premium": {"budget_units": 3.0,  "budget_price": 150.0, "actual_units": 2.6, "actual_price": 155.0, "budget_unit_cost": 75.0, "actual_unit_cost": 74.0},
+    "Value":   {"budget_units": 6.0,  "budget_price": 35.0, "actual_units": 7.2, "actual_price": 34.0, "budget_unit_cost": 24.0, "actual_unit_cost": 24.5}
+  },
+  "opex": {"SG&A": {"budget": 360, "actual": 371}, "R&D": {"budget": 45, "actual": 41}}
+}

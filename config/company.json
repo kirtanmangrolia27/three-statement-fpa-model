@@ -1,0 +1,27 @@
+{
+  "company": "Illustrative MidCo (consumer products, $mm)",
+  "base_year": 2025,
+  "opening_balance_sheet": {"cash": 120, "accounts_receivable": 165, "inventory": 210, "ppe_net": 640, "other_assets": 90,
+                            "accounts_payable": 140, "accrued_liabilities": 75, "revolver": 0, "term_debt": 450, "equity": 560},
+  "base_income": {"revenue": 1474.6},
+  "years": 5,
+  "minimum_cash": 75,
+  "revolver_limit": 200,
+  "revolver_rate": 0.075,
+  "term_debt_rate": 0.065,
+  "term_debt_amortization": 45,
+  "interest_on_cash": 0.03,
+  "tax_rate": 0.25,
+  "depreciation_rate_of_opening_ppe": 0.10,
+  "scenarios": {
+    "Base":     {"revenue_growth": [0.06, 0.06, 0.05, 0.05, 0.04], "gross_margin": [0.42, 0.425, 0.43, 0.43, 0.43],
+                 "sga_pct": 0.24, "rnd_pct": 0.03, "capex_pct": 0.05, "dso": 40, "dio": 90, "dpo": 60, "accrued_pct": 0.05,
+                 "dividend_payout": 0.30, "buybacks": [0, 20, 30, 40, 40]},
+    "Upside":   {"revenue_growth": [0.10, 0.09, 0.08, 0.07, 0.06], "gross_margin": [0.43, 0.435, 0.44, 0.44, 0.44],
+                 "sga_pct": 0.235, "rnd_pct": 0.03, "capex_pct": 0.055, "dso": 38, "dio": 85, "dpo": 62, "accrued_pct": 0.05,
+                 "dividend_payout": 0.30, "buybacks": [0, 30, 50, 60, 60]},
+    "Downside": {"revenue_growth": [-0.08, -0.02, 0.02, 0.03, 0.03], "gross_margin": [0.39, 0.395, 0.40, 0.41, 0.41],
+                 "sga_pct": 0.26, "rnd_pct": 0.03, "capex_pct": 0.04, "dso": 48, "dio": 105, "dpo": 55, "accrued_pct": 0.05,
+                 "dividend_payout": 0.30, "buybacks": [0, 0, 0, 0, 0]}
+  }
+}
